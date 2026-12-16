@@ -2,9 +2,9 @@
   "date": "2026-12-16",
   "projects": {
     "Desktop": {
-      "totalLinesAdded": 65,
-      "totalLinesRemoved": 0,
-      "totalActiveTime": 4,
+      "totalLinesAdded": 177,
+      "totalLinesRemoved": 23,
+      "totalActiveTime": 9,
       "files": {
         "/Users/moky/Desktop/xml1.json": [
           {
@@ -99,6 +99,96 @@
               "removed": []
             },
             "duration": 0,
+            "language": "html"
+          },
+          {
+            "timestamp": "2026-12-16T13:02:27.715Z",
+            "fileName": "/Users/moky/Desktop/test.html",
+            "fileType": ".html",
+            "linesAdded": 9,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "html"
+          }
+        ],
+        "/Users/moky/Desktop/vykaz1.html": [
+          {
+            "timestamp": "2026-12-16T13:02:50.044Z",
+            "fileName": "/Users/moky/Desktop/vykaz1.html",
+            "fileType": ".html",
+            "linesAdded": 29,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          },
+          {
+            "timestamp": "2026-12-16T13:03:13.157Z",
+            "fileName": "/Users/moky/Desktop/vykaz1.html",
+            "fileType": ".html",
+            "linesAdded": 13,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          }
+        ],
+        "/Users/moky/Desktop/vykaz2.html": [
+          {
+            "timestamp": "2026-12-16T13:03:36.671Z",
+            "fileName": "/Users/moky/Desktop/vykaz2.html",
+            "fileType": ".html",
+            "linesAdded": 42,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          },
+          {
+            "timestamp": "2026-12-16T13:03:54.258Z",
+            "fileName": "/Users/moky/Desktop/vykaz2.html",
+            "fileType": ".html",
+            "linesAdded": 0,
+            "linesRemoved": 23,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          }
+        ],
+        "/Users/moky/Desktop/vykaz3.html": [
+          {
+            "timestamp": "2026-12-16T13:04:18.923Z",
+            "fileName": "/Users/moky/Desktop/vykaz3.html",
+            "fileType": ".html",
+            "linesAdded": 19,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
             "language": "html"
           }
         ]
