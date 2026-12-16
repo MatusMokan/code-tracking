@@ -2,9 +2,9 @@
   "date": "2026-12-16",
   "projects": {
     "Desktop": {
-      "totalLinesAdded": 206,
+      "totalLinesAdded": 261,
       "totalLinesRemoved": 36,
-      "totalActiveTime": 15,
+      "totalActiveTime": 17,
       "files": {
         "/Users/moky/Desktop/xml1.json": [
           {
@@ -212,6 +212,36 @@
             "fileName": "/Users/moky/Desktop/vykaz4.html",
             "fileType": ".html",
             "linesAdded": 29,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          },
+          {
+            "timestamp": "2026-12-16T13:09:36.591Z",
+            "fileName": "/Users/moky/Desktop/vykaz4.html",
+            "fileType": ".html",
+            "linesAdded": 13,
+            "linesRemoved": 0,
+            "projectName": "Desktop",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "html"
+          }
+        ],
+        "/Users/moky/Desktop/vykaz5.html": [
+          {
+            "timestamp": "2026-12-16T13:09:41.929Z",
+            "fileName": "/Users/moky/Desktop/vykaz5.html",
+            "fileType": ".html",
+            "linesAdded": 42,
             "linesRemoved": 0,
             "projectName": "Desktop",
             "content": {
